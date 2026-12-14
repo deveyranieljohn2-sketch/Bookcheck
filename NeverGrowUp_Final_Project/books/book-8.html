@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Operating System Concepts | BookCheck</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="navbar navbar-expand-md" data-bs-theme="dark" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand brand" href="../index.html"><img src="../images/logo.svg" alt="BookCheck logo" width="40" height="40"><span>BookCheck</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav nav-list ms-auto">
+          <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="../catalog.html" aria-current="page">Catalog</a></li>
+          <li class="nav-item"><a class="nav-link" href="../borrowed.html">Borrowed Books</a></li>
+          <li class="nav-item"><a class="nav-link" href="../about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="../contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+<main>
+
+<section class="section">
+  <div class="container">
+    <p><a class="back-link" href="../catalog.html">&larr; Back to catalog</a></p>
+    <article class="detail">
+      <div class="row g-4">
+      <div class="col-md-4 col-lg-3">
+      <a class="cover detail-cover" href="../books/book-8.html" style="background-image:url('../images/book8.svg')"><img src="https://covers.openlibrary.org/b/isbn/9781118063330-L.jpg?default=false" alt="" loading="lazy"></a>
+      </div>
+      <div class="col-md-8 col-lg-9">
+        <span class="badge available">Available</span>
+        <h1>Operating System Concepts</h1>
+        <p>Covers processes, memory, file systems and security in modern operating systems.</p>
+        <dl>
+          <dt>Author</dt><dd>Abraham Silberschatz</dd>
+          <dt>Category</dt><dd>Computer Science</dd>
+          <dt>Publisher</dt><dd>Wiley</dd>
+          
+        </dl>
+        <a class="btn btn-primary" href="#request">Request this book</a>
+        <a class="btn btn-outline" href="../catalog.html">Browse more books</a>
+      </div>
+      </div>
+    </article>
+
+    <section class="request-box" id="request">
+      <h2>Request this book</h2>
+      <p>This book is on the shelf. Send a request and the librarian will set it aside for you.</p>
+      <form class="request-form needs-validation" novalidate action="../request-sent.html" method="get">
+        <div class="alert alert-danger d-none form-alert" role="alert">Please fix the highlighted fields before sending.</div>
+        <div class="mb-3"><label for="r-title" class="form-label">Book title</label><input class="form-control" type="text" id="r-title" name="title" value="Operating System Concepts" readonly></div>
+        <div class="mb-3"><label for="r-name" class="form-label">Full name</label><input class="form-control" type="text" id="r-name" name="name" required minlength="2" pattern=".*\S.*"><div class="invalid-feedback">Please enter your full name.</div></div>
+        <div class="mb-3"><label for="r-email" class="form-label">Email</label><input class="form-control" type="email" id="r-email" name="email" required pattern="[^@\s]+@[^@\s]+\.[^@\s]+"><div class="invalid-feedback">Please enter a valid email address, for example name@school.edu.</div></div>
+        <fieldset class="mb-3">
+          <legend class="form-label">I am a</legend>
+          <div class="form-check form-check-inline"><input class="form-check-input" type="radio" name="role" id="r-role-student" value="student" checked><label class="form-check-label" for="r-role-student">Student</label></div>
+          <div class="form-check form-check-inline"><input class="form-check-input" type="radio" name="role" id="r-role-staff" value="staff"><label class="form-check-label" for="r-role-staff">Library staff</label></div>
+        </fieldset>
+        <button type="submit" class="btn btn-primary">Request this book</button>
+      </form>
+    </section>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-4">
+    <div class="col-md-6">
+      <h3>BookCheck</h3>
+      <p>A library book availability checker made by group <strong>Never grow up</strong>.</p>
+    </div>
+    <div class="col-6 col-md-3">
+      <h3>Quick links</h3>
+      <ul>
+        <li><a href="../catalog.html">Browse the catalog</a></li>
+        <li><a href="../borrowed.html">See borrowed books</a></li>
+        <li><a href="../contact.html">Request a book</a></li>
+      </ul>
+    </div>
+    <div class="col-6 col-md-3">
+      <h3>References</h3>
+      <ul>
+        <li><a href="https://developer.mozilla.org" target="_blank" rel="noopener">MDN Web Docs</a></li>
+        <li><a href="https://www.w3schools.com" target="_blank" rel="noopener">W3Schools</a></li>
+      </ul>
+    </div>
+    </div>
+  </div>
+  <p class="copyright">&copy; 2026 Never grow up &middot; CIT16233Z K22 Final Project</p>
+</footer>
+<div class="modal fade" id="confirmModal" tabindex="-1" aria-labelledby="confirmModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2 class="modal-title fs-5 mt-0" id="confirmModalLabel">Confirm your request</h2>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <p>Please check your details before sending:</p>
+        <dl class="row mb-0" id="confirm-details"></dl>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-outline" data-bs-dismiss="modal">Go back</button>
+        <button type="button" class="btn btn-primary" id="confirm-send">Send request</button>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../js/main.js"></script>
+</body>
+</html>

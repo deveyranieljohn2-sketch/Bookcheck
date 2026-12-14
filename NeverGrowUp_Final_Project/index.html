@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | BookCheck</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="navbar navbar-expand-md" data-bs-theme="dark" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand brand" href="index.html"><img src="images/logo.svg" alt="BookCheck logo" width="40" height="40"><span>BookCheck</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav nav-list ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html" aria-current="page">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="catalog.html">Catalog</a></li>
+          <li class="nav-item"><a class="nav-link" href="borrowed.html">Borrowed Books</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+<main>
+
+<section class="hero">
+  <div class="container">
+    <div class="row align-items-center g-4">
+    <div class="col-lg-7 hero-text">
+      <h1>Is the book you need on the shelf?</h1>
+      <p>BookCheck shows which library books are available to borrow and which are out on loan, so you do not have to walk to the library to find out.</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="catalog.html">Search the catalog</a>
+        <a class="btn btn-outline" href="borrowed.html">See what's borrowed</a>
+      </div>
+    </div>
+    <div class="col-lg-5">
+    <div class="hero-stats d-grid gap-3">
+      <div class="stat"><span class="num">12</span><span class="lbl">Total titles</span></div>
+      <div class="stat stat-ok"><span class="num">8</span><span class="lbl">Available now</span></div>
+      <div class="stat stat-out"><span class="num">4</span><span class="lbl">Currently borrowed</span></div>
+    </div>
+    </div>
+    </div>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    <h2>Featured books</h2>
+    <p class="section-intro">A few titles from our collection. Use the arrows to browse, or open one to see its details.</p>
+    <div id="featuredCarousel" class="carousel slide featured-carousel" data-bs-ride="carousel" aria-label="Featured books">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#featuredCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button><button type="button" data-bs-target="#featuredCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button><button type="button" data-bs-target="#featuredCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button><button type="button" data-bs-target="#featuredCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <div class="row align-items-center g-4">
+            <div class="col-md-4">
+              <a class="cover featured-cover" href="books/book-3.html" style="background-image:url('images/book3.svg')"><img src="https://covers.openlibrary.org/b/isbn/9781118008188-L.jpg?default=false" alt="" loading="lazy"></a>
+            </div>
+            <div class="col-md-8">
+              <span class="badge available">Available</span>
+              <h3>HTML and CSS: Design and Build Websites</h3>
+              <p class="author">Jon Duckett</p>
+              <p>A visual guide to building web pages with HTML and styling them with CSS.</p>
+              <a class="btn btn-primary" href="books/book-3.html">View details</a>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="row align-items-center g-4">
+            <div class="col-md-4">
+              <a class="cover featured-cover" href="books/book-1.html" style="background-image:url('images/book1.svg')"><img src="https://covers.openlibrary.org/b/isbn/9780262033848-L.jpg?default=false" alt="" loading="lazy"></a>
+            </div>
+            <div class="col-md-8">
+              <span class="badge available">Available</span>
+              <h3>Introduction to Algorithms</h3>
+              <p class="author">Thomas H. Cormen</p>
+              <p>A comprehensive reference on algorithms and data structures used in many university courses.</p>
+              <a class="btn btn-primary" href="books/book-1.html">View details</a>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="row align-items-center g-4">
+            <div class="col-md-4">
+              <a class="cover featured-cover" href="books/book-4.html" style="background-image:url('images/book4.svg')"><img src="https://covers.openlibrary.org/b/isbn/9781118531648-L.jpg?default=false" alt="" loading="lazy"></a>
+            </div>
+            <div class="col-md-8">
+              <span class="badge borrowed">Borrowed</span>
+              <h3>JavaScript and jQuery</h3>
+              <p class="author">Jon Duckett</p>
+              <p>An introduction to interactive front-end development with JavaScript and jQuery.</p>
+              <a class="btn btn-primary" href="books/book-4.html">View details</a>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="row align-items-center g-4">
+            <div class="col-md-4">
+              <a class="cover featured-cover" href="books/book-5.html" style="background-image:url('images/book5.svg')"><img src="https://covers.openlibrary.org/b/isbn/9781491978917-L.jpg?default=false" alt="" loading="lazy"></a>
+            </div>
+            <div class="col-md-8">
+              <span class="badge available">Available</span>
+              <h3>Learning PHP, MySQL &amp; JavaScript</h3>
+              <p class="author">Robin Nixon</p>
+              <p>Step-by-step guide to dynamic websites using PHP, MySQL, JavaScript, CSS and HTML5.</p>
+              <a class="btn btn-primary" href="books/book-5.html">View details</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#featuredCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#featuredCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </div>
+</section>
+<section class="section section-alt">
+  <div class="container">
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li><strong>Browse</strong> the catalog and pick a book.</li>
+      <li><strong>Check the status</strong> badge: Available or Borrowed.</li>
+      <li><strong>Plan your visit.</strong> If a book is borrowed, note its expected return date.</li>
+    </ol>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-4">
+    <div class="col-md-6">
+      <h3>BookCheck</h3>
+      <p>A library book availability checker made by group <strong>Never grow up</strong>.</p>
+    </div>
+    <div class="col-6 col-md-3">
+      <h3>Quick links</h3>
+      <ul>
+        <li><a href="catalog.html">Browse the catalog</a></li>
+        <li><a href="borrowed.html">See borrowed books</a></li>
+        <li><a href="contact.html">Request a book</a></li>
+      </ul>
+    </div>
+    <div class="col-6 col-md-3">
+      <h3>References</h3>
+      <ul>
+        <li><a href="https://developer.mozilla.org" target="_blank" rel="noopener">MDN Web Docs</a></li>
+        <li><a href="https://www.w3schools.com" target="_blank" rel="noopener">W3Schools</a></li>
+      </ul>
+    </div>
+    </div>
+  </div>
+  <p class="copyright">&copy; 2026 Never grow up &middot; CIT16233Z K22 Final Project</p>
+</footer>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
